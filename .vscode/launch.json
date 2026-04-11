@@ -1,0 +1,30 @@
+{
+  // VS Code 调试配置：用于运行 Learning 章节里的 .ts 脚本
+  // ─────────────────────────────────────────────────────
+  // 工作原理：
+  //   - Node 22+ 原生支持执行 .ts 文件（自动 strip type annotations）
+  //   - 不需要 tsx / ts-node / build 步骤
+  //   - 直接用 VS Code 内置的 Node debugger 即可断点
+  //
+  // 使用方式：
+  //   1. 在 VS Code 中打开任一 Learning/<chapter>/*.ts 文件
+  //   2. 在想停下的行号左侧点一下打断点
+  //   3. 按 F5
+  //   4. .env 中的 ANTHROPIC_API_KEY / TAVILY_API_KEY 会自动加载
+  //
+  // 要求：Node >= 22.6（type stripping 默认启用）。本仓库实测 Node 24 OK。
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug current file",
+      "type": "node",
+      "request": "launch",
+      "program": "${file}",
+      "cwd": "${workspaceFolder}",
+      "envFile": "${workspaceFolder}/.env",
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**", "**/node_modules/**"],
+      "sourceMaps": true
+    }
+  ]
+}
