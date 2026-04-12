@@ -224,4 +224,4 @@ const graph = new StateGraph(MessagesZodState)
 
 ## 7. 接下来读什么
 
-➡️ **下一章**：[04 · Pillar 2：Planning Tool `write_todos`](../04-pillar2-todos/README.md)（待写）
+➡️ **下一章**：[04 · Pillar 2：Planning Tool `write_todos`](../04-pillar2-todos/README.md)

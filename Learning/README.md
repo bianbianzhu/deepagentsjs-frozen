@@ -34,14 +34,14 @@
 | -- | --------------------------------------------------------------------- | -------------------------------------------------------------- |
 | 00 | [概览](./00-overview/README.md)                                       | Deep Agents 是什么、四件套、和 ReAct 的关系                    |
 | 01 | [从零写一个 ReAct loop](./01-react-from-scratch/README.md)            | 用 `StateGraph + ToolNode` 手写 ReAct，**不**用 prebuilt       |
-| 02 | ReAct 的天花板（待写）                                                | 让 01 的 agent 做一件长任务，看它怎么"散架"                    |
-| 03 | Pillar 1：详细的 Prompt + Tool Description（待写）                    | 不加新工具，只升级 prompt，看行为质变                          |
-| 04 | Pillar 2：Planning Tool `write_todos`（待写）                         | 加 no-op 的规划工具 + 扩展 `state.todos` channel               |
-| 05 | Pillar 3：Mock File System（待写）                                    | 加 `ls/read/write/edit_file` + 扩展 `state.files`              |
-| 06 | Pillar 4：Sub-Agents `task` 工具（待写）                              | 把一个 ReAct agent 当工具暴露出来，理解 context isolation      |
-| 07 | 回头看 deepagentsjs（待写）                                           | 打开 `src/graph.ts`，对照我们 01-06 一路造的东西               |
-| 08 | （可选）Human-in-the-loop（待写）                                     | `postModelHook` + `interrupt()`                                |
-| 09 | 实战：research-agent 走读（待写）                                     | 完整示例收尾                                                   |
+| 02 | [ReAct 的天花板](./02-react-fails-on-deep-tasks/README.md)            | 让 01 的 agent 做一件长任务，看它怎么"散架"                    |
+| 03 | [Pillar 1：详细 Prompt](./03-pillar1-prompts/README.md)               | 不加新工具，只升级 prompt，看行为质变                          |
+| 04 | [Pillar 2：Planning Tool](./04-pillar2-todos/README.md)               | 加 no-op 的规划工具 + 扩展 `state.todos` channel               |
+| 05 | [Pillar 3：Mock File System](./05-pillar3-files/README.md)            | 加 `ls/read/write/edit_file` + 扩展 `state.files`              |
+| 06 | [Pillar 4：Sub-Agents](./06-pillar4-subagents/README.md)              | 把一个 ReAct agent 当工具暴露出来，理解 context isolation      |
+| 07 | [回头看 deepagentsjs](./07-compare-with-deepagents/README.md)         | 打开 `src/graph.ts`，对照我们 01-06 一路造的东西               |
+| 08 | [（可选）Human-in-the-loop](./08-interrupts/README.md)                | `postModelHook` + `interrupt()`                                |
+| 09 | [实战：research-agent 走读](./09-research-example/README.md)          | 完整示例收尾                                                   |
 
 ---
 
@@ -80,9 +80,9 @@ node Learning/01-react-from-scratch/react-from-scratch.ts
 - [x] `01-react-from-scratch/` ✅ 已验证可运行
 - [x] `02-react-fails-on-deep-tasks/` ✅ 已验证可运行
 - [x] `03-pillar1-prompts/` ✅ 已验证可运行
-- [ ] `04-pillar2-todos/`
-- [ ] `05-pillar3-files/`
-- [ ] `06-pillar4-subagents/`
-- [ ] `07-compare-with-deepagents/`
-- [ ] `08-interrupts/`
-- [ ] `09-research-example/`
+- [x] `04-pillar2-todos/` ✅ 已验证可运行
+- [x] `05-pillar3-files/` ✅ 已验证可运行
+- [x] `06-pillar4-subagents/` ✅ 已验证可运行
+- [x] `07-compare-with-deepagents/`
+- [x] `08-interrupts/`
+- [x] `09-research-example/`
